@@ -5,7 +5,7 @@ Delft University of Technology · \*equal contribution
 
 *Learning on Graphs Conference (LoG 2026), Proceedings of Machine Learning Research (PMLR)*
 
-[Paper](#) <!-- TODO: add the PMLR / OpenReview / arXiv link --> · [BibTeX](#citation)
+[Paper](#) <!-- TODO: add the PMLR / OpenReview / arXiv link --> · [Poster](assets/poster.pdf) · [BibTeX](#citation)
 
 ![Overview: transactions form a multigraph, a GNN flags suspicious accounts, an adversary rewires transactions to evade detection while preserving the short-cycle distribution, and adversarial training restores detection.](assets/teaser.png)
 
@@ -157,6 +157,12 @@ The reduced PR-BCD budget in the appendix (20 samples, 30 steps, 10 block resamp
 - **Attacks:** `robust_multignn/attacks/` – `uniform` (random rewiring baseline), `pgd` (projected gradient descent), `prbcd` (projected randomized block coordinate descent), and `aml` (PR-BCD and uniform for edge-level AML, including the criminal threat model). Selected by `attack_type`. PGD is implemented but not used in the configs for the paper's experiments.
 - **Cycle regularizer:** `robust_multignn/attacks/regularizers.py`, enabled with `"regularizer_terms": {"cycle_loss": λ}` in `attack_params`.
 - **Adversarial training:** `experiments/experiment_adv_train_multigin.py` (synthetic) and `experiments/experiment_adv_train.py` (AML).
+
+## Poster
+
+Presented at LoG 2026. Click the image for the full-resolution PDF.
+
+<a href="assets/poster.pdf"><img src="assets/poster.png" alt="Poster: Towards Adversarially Robust Multigraph Neural Networks for Financial Crime Analysis" width="600"></a>
 
 ## Citation
 
